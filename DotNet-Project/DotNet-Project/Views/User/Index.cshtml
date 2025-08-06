@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Welcome";
+    var email = Context.Session.GetString("UserEmail");
+}
+
+<div class="container mt-5">
+    <div class="alert alert-info shadow text-center rounded-3 p-4">
+        <h2>Welcome to the Dashboard 👋</h2>
+        @if (!string.IsNullOrEmpty(email))
+        {
+            <p class="lead mt-3">Logged in as: <strong>@email</strong></p>
+        }
+    </div>
+    <div class="text-center mt-4">
+        <a asp-controller="Product" asp-action="Index" class="btn btn-primary">Go to Products</a>
+    </div>
+</div>

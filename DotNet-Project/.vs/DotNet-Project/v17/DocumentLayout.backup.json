@@ -1,0 +1,378 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\category\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\context\\mycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\context\\mycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\category\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\user\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\views\\user\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|c:\\users\\el dib\\source\\repos\\dotnet-project\\dotnet-project\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29C7EB82-5E1C-49F7-9861-E628BCAF628E}|DotNet-Project\\DotNet-Project.csproj|solutionrelative:dotnet-project\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Program.cs",
+              "RelativeDocumentMoniker": "DotNet-Project\\Program.cs",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Program.cs*",
+              "RelativeToolTip": "DotNet-Project\\Program.cs*",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwB8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T12:25:56.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Details.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Category\\Details.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Details.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Category\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:46:23.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwBgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:46:02.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:45:34.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Create.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Category\\Create.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Create.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Category\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:45:14.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:44:45.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:34:55.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:34:32.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAmwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:34:05.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:33:44.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAmwJsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:33:27.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:23:10.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\User\\Index.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\User\\Index.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\User\\Index.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\User\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:21:32.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\User\\Login.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\User\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:21:08.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\User\\Register.cshtml",
+              "RelativeDocumentMoniker": "DotNet-Project\\Views\\User\\Register.cshtml",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Views\\User\\Register.cshtml",
+              "RelativeToolTip": "DotNet-Project\\Views\\User\\Register.cshtml",
+              "ViewState": "AgIAACIAAAAAAAAAAAAIwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-31T22:20:48.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "DotNet-Project\\Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "DotNet-Project\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAEwEQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T21:55:03.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "DotNet-Project\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "DotNet-Project\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAAAHUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T21:54:12.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "DotNet-Project\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Controllers\\UserController.cs",
+              "RelativeToolTip": "DotNet-Project\\Controllers\\UserController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAkwEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T21:25:24.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MyContext.cs",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Context\\MyContext.cs",
+              "RelativeDocumentMoniker": "DotNet-Project\\Context\\MyContext.cs",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Context\\MyContext.cs",
+              "RelativeToolTip": "DotNet-Project\\Context\\MyContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T19:54:13.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "DotNet-Project\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Models\\Category.cs",
+              "RelativeToolTip": "DotNet-Project\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T19:35:39.082Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "DotNet-Project\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Models\\Product.cs",
+              "RelativeToolTip": "DotNet-Project\\Models\\Product.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwBMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T19:31:50.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Models\\User.cs",
+              "RelativeDocumentMoniker": "DotNet-Project\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\EL DIB\\source\\repos\\DotNet-Project\\DotNet-Project\\Models\\User.cs",
+              "RelativeToolTip": "DotNet-Project\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T19:24:23.833Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
