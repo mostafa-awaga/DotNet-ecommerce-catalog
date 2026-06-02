@@ -1,4 +1,4 @@
-﻿using DotNet_Project.Context;
+using DotNet_Project.Context;
 using DotNet_Project.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
@@ -7,7 +7,12 @@ namespace DotNet_Project.Controllers
 {
     public class UserController : Controller
     {
-        MyContext db = new MyContext();
+        private readonly MyContext db;
+
+        public UserController(MyContext context)
+        {
+            db = context;
+        }
 
         // GET: User/Register
         [HttpGet]
@@ -69,6 +74,13 @@ namespace DotNet_Project.Controllers
         public IActionResult Index()
         {
             return View();
+        }
+
+        [HttpGet]
+        public IActionResult Logout()
+        {
+            HttpContext.Session.Clear();
+            return RedirectToAction("Login");
         }
     }
 }

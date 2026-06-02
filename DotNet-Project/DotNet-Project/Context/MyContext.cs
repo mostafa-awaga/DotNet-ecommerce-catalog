@@ -1,14 +1,25 @@
-﻿using DotNet_Project.Models;
+using DotNet_Project.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace DotNet_Project.Context
 {
     public class MyContext : DbContext
     {
+        public MyContext()
+        {
+        }
+
+        public MyContext(DbContextOptions<MyContext> options) : base(options)
+        {
+        }
+
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            string connectionString = "Server=DESKTOP-KC8Q2AH;Database=DotNet-Project;Trusted_Connection=True;TrustServerCertificate=true";
-            optionsBuilder.UseSqlServer(connectionString);
+            if (!optionsBuilder.IsConfigured)
+            {
+                string connectionString = "Server=DESKTOP-KC8Q2AH;Database=DotNet-Project;Trusted_Connection=True;TrustServerCertificate=true";
+                optionsBuilder.UseSqlServer(connectionString);
+            }
         }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)

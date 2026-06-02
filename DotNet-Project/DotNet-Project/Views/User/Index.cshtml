@@ -1,17 +1,55 @@
-﻿@{
-    ViewData["Title"] = "Welcome";
+@{
+    ViewData["Title"] = "Dashboard";
     var email = Context.Session.GetString("UserEmail");
 }
 
-<div class="container mt-5">
-    <div class="alert alert-info shadow text-center rounded-3 p-4">
-        <h2>Welcome to the Dashboard 👋</h2>
+<div class="container py-4">
+    <div class="card-glass text-center p-5 mb-5 animate-fade-in-up">
+        <h2 class="text-gradient-primary fw-bold mb-2">Welcome back 👋</h2>
         @if (!string.IsNullOrEmpty(email))
         {
-            <p class="lead mt-3">Logged in as: <strong>@email</strong></p>
+            <p class="lead text-muted">Logged in as <strong class="text-dark">@email</strong></p>
         }
     </div>
-    <div class="text-center mt-4">
-        <a asp-controller="Product" asp-action="Index" class="btn btn-primary">Go to Products</a>
+
+    <div class="row g-4 animate-fade-in-up" style="animation-delay: 0.15s;">
+        <div class="col-md-6 col-lg-4">
+            <div class="card-glass text-center p-4 h-100 hover-lift border-0 shadow-sm">
+                <div class="d-inline-flex p-3 bg-primary-light text-primary rounded-circle mb-3">
+                    <i class="fa-solid fa-boxes-stacked fa-2x"></i>
+                </div>
+                <h5 class="fw-bold">Products</h5>
+                <p class="text-muted small">Add, update, or remove products and stock.</p>
+                <a asp-controller="Product" asp-action="Index" class="btn btn-outline-primary btn-sm rounded-pill px-4 mt-auto">
+                    <i class="fa-solid fa-chevron-right me-1"></i> Go to Products
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card-glass text-center p-4 h-100 hover-lift border-0 shadow-sm">
+                <div class="d-inline-flex p-3 bg-primary-light text-primary rounded-circle mb-3">
+                    <i class="fa-solid fa-tags fa-2x"></i>
+                </div>
+                <h5 class="fw-bold">Categories</h5>
+                <p class="text-muted small">Manage product classifications and tags.</p>
+                <a asp-controller="Category" asp-action="Index" class="btn btn-outline-primary btn-sm rounded-pill px-4 mt-auto">
+                    <i class="fa-solid fa-chevron-right me-1"></i> Go to Categories
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-12 col-lg-4">
+            <div class="card-glass text-center p-4 h-100 hover-lift border-0 shadow-sm">
+                <div class="d-inline-flex p-3 rounded-circle mb-3" style="background: rgba(239,71,111,0.08);">
+                    <i class="fa-solid fa-right-from-bracket fa-2x" style="color: #ef476f;"></i>
+                </div>
+                <h5 class="fw-bold">Sign Out</h5>
+                <p class="text-muted small">End your current session securely.</p>
+                <a asp-controller="User" asp-action="Logout" class="btn btn-logout btn-sm rounded-pill px-4 mt-auto">
+                    <i class="fa-solid fa-right-from-bracket me-1"></i> Logout
+                </a>
+            </div>
+        </div>
     </div>
 </div>

@@ -1,20 +1,37 @@
-﻿@model DotNet_Project.Models.Category
+@model DotNet_Project.Models.Category
 @{
     ViewData["Title"] = "Category Details";
 }
 
 <div class="container mt-4">
-    <h2 class="text-center mb-4">Category Details</h2>
+    <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8 col-sm-12">
+            <div class="card-glass animate-fade-in-up">
+                <div class="card-header-glass text-center">
+                    <h2 class="text-gradient-primary mb-1"><i class="fa-solid fa-circle-info me-2"></i>Category Details</h2>
+                    <p class="text-muted small">Viewing details of the selected tag classification</p>
+                </div>
+                <div class="card-body p-0">
+                    <div class="p-4 bg-light rounded-4 border mb-4">
+                        <small class="text-muted d-block mb-1"><i class="fa-solid fa-tag text-primary me-2"></i>Category Name</small>
+                        <span class="fs-4 fw-bold text-dark">@Model.Name</span>
+                    </div>
 
-    <dl class="row">
-        <dt class="col-sm-3">Name</dt>
-        <dd class="col-sm-9">@Model.Name</dd>
+                    <div class="p-4 bg-light rounded-4 border mb-4">
+                        <small class="text-muted d-block mb-1"><i class="fa-solid fa-align-left text-primary me-2"></i>Description</small>
+                        <span class="text-muted fs-6 leading-relaxed">@Model.Description</span>
+                    </div>
 
-        <dt class="col-sm-3">Description</dt>
-        <dd class="col-sm-9">@Model.Description</dd>
-    </dl>
-
-    <div class="text-center mt-4">
-        <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+                    <div class="d-flex gap-3">
+                        <a asp-action="Edit" asp-route-id="@Model.CategoryId" class="btn btn-warning text-white flex-grow-1 shadow-sm">
+                            <i class="fa-solid fa-pen-to-square me-2"></i>Edit Category
+                        </a>
+                        <a asp-action="Index" class="btn btn-outline-secondary px-4">
+                            <i class="fa-solid fa-arrow-left me-2"></i>Back to List
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 </div>

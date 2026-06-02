@@ -1,4 +1,4 @@
-﻿using DotNet_Project.Context;
+using DotNet_Project.Context;
 using DotNet_Project.Models;
 using Microsoft.AspNetCore.Mvc;
 
@@ -6,7 +6,21 @@ namespace DotNet_Project.Controllers
 {
     public class CategoryController : Controller
     {
-        MyContext db = new MyContext();
+        private readonly MyContext db;
+
+        public CategoryController(MyContext context)
+        {
+            db = context;
+        }
+
+        public override void OnActionExecuting(Microsoft.AspNetCore.Mvc.Filters.ActionExecutingContext context)
+        {
+            if (string.IsNullOrEmpty(HttpContext.Session.GetString("UserEmail")))
+            {
+                context.Result = RedirectToAction("Login", "User");
+            }
+            base.OnActionExecuting(context);
+        }
 
         // GET: Category
         [HttpGet]
